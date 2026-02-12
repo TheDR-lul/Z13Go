@@ -1,0 +1,24 @@
+{
+  "name": "default",
+  "description": "Default mapping: Left = LStick/Dpad/LB/LT, Right = RStick/ABXY/RB/RT",
+  "left_stick": { "axis_x": "left_x", "axis_y": "left_y" },
+  "right_stick": { "axis_x": "right_x", "axis_y": "right_y" },
+  "dpad": { "up": "dpad_up", "down": "dpad_down", "left": "dpad_left", "right": "dpad_right" },
+  "buttons": {
+    "a": "right_b",
+    "b": "right_a",
+    "x": "right_y",
+    "y": "right_x",
+    "lb": "left_l1",
+    "rb": "right_r1",
+    "lt": "left_trigger",
+    "rt": "right_trigger",
+    "back": "left_select",
+    "start": "right_start",
+    "guide": "left_guide"
+  },
+  "gyro_mouse_enabled": false,
+  "trackpad_mode": "right_stick",
+  "deadzone_left": 0.15,
+  "deadzone_right": 0.15
+}

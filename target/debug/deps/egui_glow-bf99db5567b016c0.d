@@ -1,0 +1,11 @@
+C:\Users\anton\Documents\Git\Z13Go\target\debug\deps\egui_glow-bf99db5567b016c0.d: C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\lib.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\painter.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\misc_util.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader_version.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\vao.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/vertex.glsl C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/fragment.glsl
+
+C:\Users\anton\Documents\Git\Z13Go\target\debug\deps\libegui_glow-bf99db5567b016c0.rmeta: C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\lib.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\painter.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\misc_util.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader_version.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\vao.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/vertex.glsl C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/fragment.glsl
+
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\lib.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\painter.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\misc_util.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader_version.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\vao.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/vertex.glsl:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.31.1\src\shader/fragment.glsl:

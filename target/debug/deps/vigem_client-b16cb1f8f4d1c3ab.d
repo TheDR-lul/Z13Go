@@ -1,0 +1,11 @@
+C:\Users\anton\Documents\Git\Z13Go\target\debug\deps\vigem_client-b16cb1f8f4d1c3ab.d: C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\lib.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\bus.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\event.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\error.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\client.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\x360.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\ds4.rs
+
+C:\Users\anton\Documents\Git\Z13Go\target\debug\deps\libvigem_client-b16cb1f8f4d1c3ab.rmeta: C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\lib.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\bus.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\event.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\error.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\client.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\x360.rs C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\ds4.rs
+
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\lib.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\bus.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\event.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\error.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\client.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\x360.rs:
+C:\Users\anton\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vigem-client-0.1.4\src\ds4.rs:

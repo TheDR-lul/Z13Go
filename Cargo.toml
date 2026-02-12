@@ -1,0 +1,58 @@
+[package]
+name = "z13go"
+version = "0.1.0"
+edition = "2021"
+description = "Legion Go 2 dual controller HID analyzer and XInput aggregator"
+authors = ["Z13Go"]
+license = "MIT"
+
+[dependencies]
+# GUI
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+egui_plot = "0.31"
+
+# Windows HID
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Threading",
+    "Win32_UI_Input",
+    "Win32_UI_Input_XboxController",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_Graphics_Gdi",
+    "Win32_System_SystemServices",
+    "Win32_Security",
+    "Win32_Networking_WinSock",
+    # WinRT - Windows.Gaming.Input for RawGameController access
+    "Gaming_Input",
+    "Foundation_Collections",
+    "Win32_System_Com",
+] }
+hidapi = { version = "2.6", features = ["windows-native"] }
+
+# HID descriptor parsing
+hidreport = { version = "0.6", features = ["hut"] }
+hut = "0.5"
+
+# Virtual controller
+vigem-client = "0.1"
+
+# Concurrency
+crossbeam-channel = "0.5"
+parking_lot = "0.12"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Logging and errors
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+
+[target.'cfg(windows)'.build-dependencies]
+windows = { version = "0.58", features = ["Win32_System_SystemServices"] }
